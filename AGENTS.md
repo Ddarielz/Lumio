@@ -10,7 +10,15 @@ Lumio es una plataforma de finanzas personales y familiares diseñada para lleva
 - **Autenticación:** Supabase (logins y gestión de usuarios)
 - **ORM:** Prisma
 
-> *Nota: Los comandos de ejecución (`dev`, `build`, `test`) se agregarán aquí en cuanto se inicialicen las carpetas del proyecto.*
+## Comandos del proyecto
+> *En Windows PowerShell (si `ExecutionPolicy` bloquea `npm.ps1`), usar `npm.cmd` / `npx.cmd` en lugar de `npm` / `npx`.*
+
+- **Instalar dependencias (raíz):** `npm install`
+- **Desarrollo Backend (`apps/api`):** `npm run dev:api`
+- **Desarrollo Frontend (`apps/web`):** `npm run dev:web`
+- **Build completo (`api` + `web`):** `npm run build` (o `npm run build:api` / `npm run build:web`)
+- **Tests Backend (`apps/api`):** `npm run test:api`
+- **Lint:** `npm run lint:api` / `npm run lint:web`
 
 ## Reglas intocables
 1. **Lógica financiera (50/30/20):** Por ahora, el presupuesto y la clasificación de gastos se rigen bajo la regla **50/30/20** (50% necesidades, 30% deseos, 20% ahorro/deudas). Esta estrategia podrá evolucionar en futuras versiones.
